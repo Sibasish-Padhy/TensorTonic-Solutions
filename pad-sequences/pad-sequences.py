@@ -15,9 +15,7 @@ def pad_sequences(seqs: list, pad_value: int = 0, max_len: int | None = None) ->
         #print(L)
         for i in range(0, len(seqs)):
             if L > len(seqs[i]) :
-               print(len(seqs[i]))
                padding_needed = max(0, L- len(seqs[i]))
-               print(padding_needed)
                for j in range(0, padding_needed):
                  seqs[i].append(pad_value)
             elif L< len(seqs[i]):
