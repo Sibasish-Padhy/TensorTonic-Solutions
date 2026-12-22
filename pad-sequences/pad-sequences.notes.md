@@ -1,0 +1,1 @@
+Please revise this concept of necessities of padding (converts variable length input to fixed length) for batch processing and parallelism in gpus
