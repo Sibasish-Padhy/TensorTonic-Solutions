@@ -7,5 +7,5 @@ def dot_product(x: list, y: list) -> float:
     # Write code here
     x = np.array(x,dtype=float)
     y = np.array(y,dtype = float)
-    return (x.T@y)
+    return (np.dot(x,y))
     pass
